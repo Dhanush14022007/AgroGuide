@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroGuide — Growing Smarter. Farming Better.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+  <!-- Compact Top Navigation Bar (5 Primary Items on Desktop) -->
+  <header class="top-navbar" id="top-navbar">
+    <div class="navbar-inner">
+      <a href="#home" class="brand-lockup" id="brand-home-link">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">AgroGuide</span>
+          <span class="brand-tagline" id="brand-tagline">Growing Smarter. Farming Better.</span>
+        </div>
+      </a>
+
+      <!-- 5 Primary Navigation Items (Desktop) -->
+      <nav class="nav-tabs" role="tablist" aria-label="Main navigation">
+        <button class="nav-tab is-active" id="nav-home" role="tab" aria-selected="true" data-nav="home" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          <span data-i18n="nav_home">Home</span>
+        </button>
+
+        <button class="nav-tab" id="nav-crops" role="tab" aria-selected="false" data-nav="crops" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 20h10"></path><path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+            <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
+            <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+          </svg>
+          <span data-i18n="nav_crops">Crops</span>
+        </button>
+
+        <button class="nav-tab" id="nav-diagnose" role="tab" aria-selected="false" data-nav="diagnose" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          <span data-i18n="nav_diagnose">Diagnose</span>
+        </button>
+
+        <button class="nav-tab" id="nav-weather" role="tab" aria-selected="false" data-nav="weather" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+          </svg>
+          <span data-i18n="nav_weather">Weather</span>
+        </button>
+
+        <button class="nav-tab" id="nav-more" role="tab" aria-selected="false" data-nav="more" type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          </svg>
+          <span data-i18n="nav_more">More</span>
+          <span class="nav-badge" id="saved-count" title="Saved items">0</span>
+        </button>
+      </nav>
+
+      <!-- Compact Utility Controls -->
+      <div class="navbar-actions">
+        <button id="toggle-lang" class="toggle-pill" type="button" aria-pressed="false" title="Switch between English and Kannada + English labels">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="toggle-lang-label">English / ಕನ್ನಡ</span>
+        </button>
+
+        <button id="btn-farm-profile-pill" class="advisor-pill" type="button" title="Open My Farm Profile">
+          <span class="advisor-avatar" aria-hidden="true">🌱</span>
+          <span class="advisor-meta">
+            <span class="advisor-title" id="header-profile-title">My Farm</span>
+            <span class="advisor-sub" id="header-profile-sub">Set District</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-container">
+    <!-- 1. HOME PANEL -->
+    <section id="panel-home" class="view-panel is-active" aria-labelledby="nav-home">
+      <div id="home-root"></div>
+    </section>
+
+    <!-- 2. CROPS JOURNEY PANEL -->
+    <section id="panel-crops" class="view-panel" aria-labelledby="nav-crops">
+      <div id="crops-journey-root"></div>
+    </section>
+
+    <!-- 3. DIAGNOSE & ADVISORY PANEL -->
+    <section id="panel-diagnose" class="view-panel" aria-labelledby="nav-diagnose">
+      <div class="page-head-bar">
+        <div>
+          <span class="section-kicker" data-i18n="diag_kicker">Identify Crop Problem · Guided Check</span>
+          <h1 class="page-title" data-i18n="diag_title">Diagnose Crop &amp; Get Safe Advice</h1>
+          <p class="page-subtitle" data-i18n="diag_subtitle">
+            Select your crop, add a photo or symptom, and enter soil details (optional) for organic-first and safe treatment advice.
+          </p>
+        </div>
+        <div class="page-head-actions">
+          <button id="toggle-units" class="toggle-pill" type="button" aria-pressed="true" title="Switch dosage units">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span id="toggle-units-label">Units: 15L Tank / Acre</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Photo + Step Helper Card -->
+      <div id="diagnosis-photo-helper"></div>
+
+      <!-- Existing Full Crop & Soil Advisory Studio -->
+      <div class="studio-grid" id="advisory-studio">
+        <div class="advisory-form-col">
+          <div id="advisory-form-root"></div>
+        </div>
+        <div class="advisory-report-col">
+          <div id="advisory-report-root"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WEATHER & ALERTS PANEL -->
+    <section id="panel-weather" class="view-panel" aria-labelledby="nav-weather">
+      <div id="weather-root"></div>
+    </section>
+
+    <!-- 5. MORE MENU & SECONDARY FEATURES PANEL -->
+    <section id="panel-more" class="view-panel" aria-labelledby="nav-more">
+      <div id="more-menu-root"></div>
+      <div id="more-subview-wrap" hidden>
+        <div class="subview-topbar">
+          <button type="button" id="btn-back-to-more" class="btn-secondary">← Back to More Menu</button>
+          <span class="status-badge badge-optimal" id="subview-breadcrumb">More</span>
+        </div>
+        <div id="more-subview-treatment" class="more-subview" hidden></div>
+        <div id="more-subview-location" class="more-subview" hidden></div>
+        <div id="more-subview-karnataka" class="more-subview" hidden>
+          <div id="karnataka-explorer-root"></div>
+        </div>
+        <div id="more-subview-awareness" class="more-subview" hidden>
+          <div id="awareness-hub-root"></div>
+        </div>
+        <div id="more-subview-saved" class="more-subview" hidden>
+          <div id="saved-reports-root"></div>
+        </div>
+        <div id="more-subview-profile" class="more-subview" hidden>
+          <div id="farm-profile-root"></div>
+        </div>
+        <div id="more-subview-help" class="more-subview" hidden>
+          <div id="help-support-root"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>AgroGuide</strong> · <span>Growing Smarter. Farming Better.</span>
+      </div>
+      <p class="footer-note">
+        Guidance is for educational and farmer decision-support purposes. Always verify CIBRC product labels and consult your local Krishi Vigyan Kendra (KVK) or UAS/UAHS advisory before applying chemicals.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar (5 Primary Items) -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <button type="button" class="bottom-nav-item is-active" data-nav="home">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+      </svg>
+      <span data-i18n="nav_home">Home</span>
+    </button>
+    <button type="button" class="bottom-nav-item" data-nav="crops">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 20h10"></path><path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+        <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
+        <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+      </svg>
+      <span data-i18n="nav_crops">Crops</span>
+    </button>
+    <button type="button" class="bottom-nav-item" data-nav="diagnose">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+        <circle cx="12" cy="13" r="4"></circle>
+      </svg>
+      <span data-i18n="nav_diagnose">Diagnose</span>
+    </button>
+    <button type="button" class="bottom-nav-item" data-nav="weather">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+      </svg>
+      <span data-i18n="nav_weather">Weather</span>
+    </button>
+    <button type="button" class="bottom-nav-item" data-nav="more">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+        <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+        <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+        <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+      </svg>
+      <span data-i18n="nav_more">More</span>
+    </button>
+  </nav>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

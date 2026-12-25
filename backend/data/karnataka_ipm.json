@@ -1,0 +1,257 @@
+{
+  "summary": {
+    "title": "Karnataka AgroGuide — Crops, Diseases, Pests & IPM Database",
+    "subtitle": "Structured reference for website import | Verify chemical dosages with current CIBRC labels & local UAS/UAHS Package of Practices.",
+    "publishing_note": "Website Publishing Note: This workbook consolidates the AgroGuide research framework into Excel format. Before publishing chemical pesticide dosages to farmers, verify current CIBRC (Central Insecticide Board & Registration Committee) label claims and local UAS/UAHS Package of Practices for each district, as approvals and resistance advisories change seasonally."
+  },
+  "zones": [
+    {
+      "zone": "Zone 1",
+      "zone_name": "North Eastern Transition",
+      "districts_taluks": "Bidar, parts of Kalaburagi",
+      "major_crops_varieties": "Pigeonpea (BRG-3, BRG-5), Chickpea (JG-11, JAKI-9218), Sorghum, Sugarcane"
+    },
+    {
+      "zone": "Zone 2",
+      "zone_name": "North Eastern Dry",
+      "districts_taluks": "Kalaburagi, Yadgir, Raichur",
+      "major_crops_varieties": "Pigeonpea, Cotton, Paddy (Gangavathi Sona), Sunflower (KBSH-78, KBSH-85), Groundnut"
+    },
+    {
+      "zone": "Zone 3",
+      "zone_name": "Northern Dry",
+      "districts_taluks": "Vijayapura, Bagalkot, Koppal, Gadag, Athani, Gokak, Ramdurg",
+      "major_crops_varieties": "Maize (MAH-14-138), Sugarcane (VCF-0517), Pomegranate, Grapes, Onion, Chickpea"
+    },
+    {
+      "zone": "Zone 4",
+      "zone_name": "Central Dry",
+      "districts_taluks": "Chitradurga, Davanagere, Tumakuru",
+      "major_crops_varieties": "Ragi (KMR-630, ML-322), Groundnut (GPBD-4, GPBD-5), Maize, Coconut, Arecanut"
+    },
+    {
+      "zone": "Zone 5",
+      "zone_name": "Eastern Dry",
+      "districts_taluks": "Bengaluru, Kolar, Chikkaballapur, Ramanagara",
+      "major_crops_varieties": "Ragi (GPU-101, KMR-316), Tomato, Mango, Grapes, Mulberry"
+    },
+    {
+      "zone": "Zone 6",
+      "zone_name": "Southern Dry",
+      "districts_taluks": "Mysuru, Mandya, Chamarajanagar",
+      "major_crops_varieties": "Paddy (KMP-220, MSN-99), Sugarcane (COVC-16061), Ragi, Banana, Turmeric"
+    },
+    {
+      "zone": "Zone 7",
+      "zone_name": "Southern Transition",
+      "districts_taluks": "Hassan, parts of Mysuru, Shivamogga, Chikmagalur",
+      "major_crops_varieties": "Maize, Potato, Tobacco, Coffee, Paddy, Ginger"
+    },
+    {
+      "zone": "Zone 8",
+      "zone_name": "Northern Transition",
+      "districts_taluks": "Belagavi, Bailhongal, Chikkodi, Hukkeri, Dharwad, Haveri",
+      "major_crops_varieties": "Soybean, Cotton, Chilli, Maize, Groundnut (TAG-24), Sugarcane"
+    },
+    {
+      "zone": "Zone 9",
+      "zone_name": "Hilly Zone",
+      "districts_taluks": "Shivamogga (Sagara, Thirthahalli, Hosanagara), Uttara Kannada, Kodagu, Chikmagalur, Khanapur",
+      "major_crops_varieties": "Arecanut, Black Pepper, Coffee, Cardamom, Paddy, Ginger, Vanilla"
+    },
+    {
+      "zone": "Zone 10",
+      "zone_name": "Coastal Zone",
+      "districts_taluks": "Dakshina Kannada, Udupi, Karwar",
+      "major_crops_varieties": "Paddy, Coconut, Arecanut, Cashew, Cocoa, Banana"
+    }
+  ],
+  "ipm_records": [
+    {
+      "id": "ka-ipm-01",
+      "crop": "Paddy (Rice)",
+      "key_varieties": "KMP-220, KMP-225, MSN-99, Gangavathi Sona",
+      "problem_name": "Blast (Magnaporthe oryzae)",
+      "problem_type": "Disease",
+      "organic_control": "Pseudomonas fluorescens (seed treatment @ 10 g/kg + foliar spray @ 5 g/L).",
+      "chemical_control": "Tricyclazole 75% WP @ 0.6 g/L or Azoxystrobin.",
+      "most_suggested_ipm": "Use resistant varieties, avoid excess nitrogen fertilizer, and apply Pseudomonas preventively at tillering and panicle initiation.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-02",
+      "crop": "Paddy (Rice)",
+      "key_varieties": "KMP-220, KMP-225, MSN-99, Gangavathi Sona",
+      "problem_name": "Brown Plant Hopper (BPH)",
+      "problem_type": "Pest",
+      "organic_control": "Neem oil 3% (30 mL/L) or Beauveria bassiana @ 5 g/L.",
+      "chemical_control": "Pymetrozine 50% WG or Dinotefuran (only if economic threshold is crossed).",
+      "most_suggested_ipm": "Drain water from the field for 3–4 days to break the humidity cycle, leave alleyways (20–30 cm every 2 m) for sunlight, and avoid indiscriminate broad-spectrum sprays.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-03",
+      "crop": "Paddy (Rice)",
+      "key_varieties": "KMP-220, KMP-225, MSN-99, Gangavathi Sona",
+      "problem_name": "Stem Borer",
+      "problem_type": "Pest",
+      "organic_control": "Release Trichogramma japonicum egg cards; use pheromone traps (5–8/acre).",
+      "chemical_control": "Chlorantraniliprole 0.4% GR or Cartap Hydrochloride.",
+      "most_suggested_ipm": "Clip seedling tips before transplanting and install pheromone traps early.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-04",
+      "crop": "Arecanut",
+      "key_varieties": "Hilly & Coastal Zone cultivars",
+      "problem_name": "Koleroga / Fruit Rot (Phytophthora meadii)",
+      "problem_type": "Disease",
+      "organic_control": "Phytosanitation (collect and destroy fallen nuts); Trichoderma viride soil application enriched with FYM.",
+      "chemical_control": "1% Bordeaux Mixture (1 kg Copper Sulphate + 1 kg Quicklime in 100 L water) sprayed twice: pre-monsoon and 35–45 days later.",
+      "most_suggested_ipm": "Preventive 1% Bordeaux mixture spray combined with proper drainage and crown cleaning before rains start.",
+      "verification_status": "UAHS Standard"
+    },
+    {
+      "id": "ka-ipm-05",
+      "crop": "Arecanut",
+      "key_varieties": "Hilly & Coastal Zone cultivars",
+      "problem_name": "Yellow Leaf Disease (YLD)",
+      "problem_type": "Disease",
+      "organic_control": "Balanced organic manure (FYM/compost) + Trichoderma + Neem cake (2 kg/palm/year).",
+      "chemical_control": "No curative chemical exists; focus on micronutrients (Boron, Zinc, Magnesium).",
+      "most_suggested_ipm": "Integrated nutrient management and improving soil drainage rather than repeated fungicide sprays.",
+      "verification_status": "UAHS Advisory"
+    },
+    {
+      "id": "ka-ipm-06",
+      "crop": "Arecanut",
+      "key_varieties": "Hilly & Coastal Zone cultivars",
+      "problem_name": "Spindle Bug",
+      "problem_type": "Pest",
+      "organic_control": "Neem oil-based sprays directed into the crown.",
+      "chemical_control": "Dimethoate or Lambda-cyhalothrin (only on severely affected palms, as per local UAHS advice).",
+      "most_suggested_ipm": "Keep crowns clean and monitor young palms during dry spells.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-07",
+      "crop": "Ragi (Finger Millet)",
+      "key_varieties": "KMR-630, KMR-316, ML-322, GPU-101",
+      "problem_name": "Blast (Leaf, Neck & Finger Blast)",
+      "problem_type": "Disease",
+      "organic_control": "Seed treatment with Pseudomonas fluorescens @ 10 g/kg.",
+      "chemical_control": "Carbendazim or Tricyclazole 75% WP @ 0.6 g/L (at 50% flowering).",
+      "most_suggested_ipm": "Choose resistant varieties like GPU-101 or ML-322, sow early, and avoid high nitrogen doses.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-08",
+      "crop": "Pigeonpea (Tur / Togari)",
+      "key_varieties": "BRG-3, BRG-5, BRG-10-2",
+      "problem_name": "Wilt (Fusarium udum)",
+      "problem_type": "Disease",
+      "organic_control": "Seed treatment with Trichoderma viride @ 4–5 g/kg + soil application with FYM.",
+      "chemical_control": "Carbendazim seed treatment (only if Trichoderma is not used).",
+      "most_suggested_ipm": "Crop rotation with cereals (sorghum/maize) for 2–3 years and using wilt-tolerant varieties like BRG-5.",
+      "verification_status": "UAS Standard"
+    },
+    {
+      "id": "ka-ipm-09",
+      "crop": "Pigeonpea (Tur / Togari)",
+      "key_varieties": "BRG-3, BRG-5, BRG-10-2",
+      "problem_name": "Pod Borer (Helicoverpa armigera)",
+      "problem_type": "Pest",
+      "organic_control": "HaNPV (250 LE/acre), Neem Seed Kernel Extract (NSKE) 5%, and bird perches (10–15/acre).",
+      "chemical_control": "Emamectin Benzoate 5% SG or Chlorantraniliprole 18.5% SC.",
+      "most_suggested_ipm": "Install pheromone traps (5/acre) at flowering, spray NSKE 5% at early larval stages, and use chemical insecticides only if pod damage crosses threshold.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-10",
+      "crop": "Groundnut",
+      "key_varieties": "GPBD-4, GPBD-5, GKVK-27, TAG-24",
+      "problem_name": "Tikka Leaf Spot & Rust",
+      "problem_type": "Disease",
+      "organic_control": "Pseudomonas fluorescens foliar spray; crop rotation.",
+      "chemical_control": "Chlorothalonil or Hexaconazole / Tebuconazole.",
+      "most_suggested_ipm": "Grow resistant varieties (GPBD-4 and GPBD-5) to drastically reduce fungicide sprays.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-11",
+      "crop": "Groundnut",
+      "key_varieties": "GPBD-4, GPBD-5, GKVK-27, TAG-24",
+      "problem_name": "White Grub",
+      "problem_type": "Pest",
+      "organic_control": "Deep summer ploughing; Metarhizium anisopliae soil application.",
+      "chemical_control": "Seed treatment with Imidacloprid/Chlorpyrifos (per local recommendation).",
+      "most_suggested_ipm": "Community-level collection of adult beetles from neem/acacia trees after the first monsoon showers.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-12",
+      "crop": "Black Pepper",
+      "key_varieties": "Hilly Zone cultivars",
+      "problem_name": "Quick Wilt (Phytophthora capsici)",
+      "problem_type": "Disease",
+      "organic_control": "Trichoderma harzianum + Pseudomonas fluorescens applied around the basin with compost (pre- and post-monsoon).",
+      "chemical_control": "1% Bordeaux mixture spray on foliage + 0.2% Copper Oxychloride soil drench.",
+      "most_suggested_ipm": "Good drainage, pruning lower runners touching the soil, and combining biocontrols with a preventive Bordeaux spray.",
+      "verification_status": "UAHS Standard"
+    },
+    {
+      "id": "ka-ipm-13",
+      "crop": "Tomato & Chilli",
+      "key_varieties": "Commercial & hybrid cultivars",
+      "problem_name": "Early/Late Blight & Leaf Spot",
+      "problem_type": "Disease",
+      "organic_control": "Trichoderma / Pseudomonas sprays; removing lower infected leaves.",
+      "chemical_control": "Mancozeb or Azoxystrobin + Difenoconazole.",
+      "most_suggested_ipm": "Drip irrigation instead of overhead watering to keep foliage dry, plus crop rotation.",
+      "verification_status": "Verify CIBRC label"
+    },
+    {
+      "id": "ka-ipm-14",
+      "crop": "Tomato & Chilli",
+      "key_varieties": "Commercial & hybrid cultivars",
+      "problem_name": "Thrips & Mites (Leaf Curl)",
+      "problem_type": "Pest",
+      "organic_control": "Blue/Yellow sticky traps (15–20/acre); Neem oil 10,000 ppm @ 2–3 mL/L.",
+      "chemical_control": "Spinetoram / Fipronil (for thrips) or Spiromesifen / Abamectin (for mites).",
+      "most_suggested_ipm": "Physical traps and neem oil early; rotate chemical modes of action so pests don't build resistance.",
+      "verification_status": "Verify CIBRC label"
+    }
+  ],
+  "live_data_sources": [
+    {
+      "institution": "UAS Bengaluru",
+      "website": "uasbangalore.edu.in",
+      "url": "https://uasbangalore.edu.in",
+      "data_available": "Official variety releases, POP (Package of Practices), and pest advisories for Southern/Central/Eastern zones."
+    },
+    {
+      "institution": "UAHS Shivamogga",
+      "website": "uahs.edu.in",
+      "url": "https://uahs.edu.in",
+      "data_available": "Best source for Hilly (Malnad) and Coastal crops like arecanut, pepper, paddy, and ginger."
+    },
+    {
+      "institution": "Karnataka LRI Portal",
+      "website": "lri.karnataka.gov.in",
+      "url": "https://lri.karnataka.gov.in",
+      "data_available": "Official taluk-level soil, land resource, and agro-climatic zone maps."
+    },
+    {
+      "institution": "CIBRC (Central Insecticide Board)",
+      "website": "cibrc.nic.in",
+      "url": "https://cibrc.nic.in",
+      "data_available": "Latest legal chemical pesticide label claims and banned-chemical updates."
+    },
+    {
+      "institution": "IMD Agromet Advisories",
+      "website": "imdagrimet.gov.in",
+      "url": "https://imdagrimet.gov.in",
+      "data_available": "District-wise real-time weather and pest-outbreak warnings."
+    }
+  ]
+}
