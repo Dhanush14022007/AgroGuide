@@ -1,1 +1,1 @@
-# AgroGuide Backend Package
+# AgroGuide backend package.

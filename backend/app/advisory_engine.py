@@ -46,7 +46,6 @@ def _evaluate_soil(soil: Dict[str, Any], crop: Dict[str, Any]) -> Dict[str, Any]
 
     opt_min, opt_max = crop.get("optimal_ph", [6.0, 7.2])
 
-    # Score calculation (0 - 100)
     score = 88
     parameters: List[Dict[str, Any]] = []
     pest_links: List[str] = []
@@ -54,7 +53,6 @@ def _evaluate_soil(soil: Dict[str, Any], crop: Dict[str, Any]) -> Dict[str, Any]
     mid_season_steps: List[str] = []
     next_cycle_steps: List[str] = []
 
-    # 1. pH assessment
     if ph < 5.5:
         ph_status = "acidic"
         score -= 18 if ph < 5.0 else 12
@@ -98,7 +96,6 @@ def _evaluate_soil(soil: Dict[str, Any], crop: Dict[str, Any]) -> Dict[str, Any]
         "interpretation": ph_note,
     })
 
-    # 2. Organic Carbon
     if oc < 0.50:
         oc_status = "low"
         score -= 18
@@ -134,7 +131,6 @@ def _evaluate_soil(soil: Dict[str, Any], crop: Dict[str, Any]) -> Dict[str, Any]
         "interpretation": oc_note,
     })
 
-    # 3. NPK balance
     if n_level == "high":
         score -= 8
         pest_links.append(
@@ -173,7 +169,6 @@ def _evaluate_soil(soil: Dict[str, Any], crop: Dict[str, Any]) -> Dict[str, Any]
         ),
     })
 
-    # 4. Salinity & Drainage
     if salinity == "high_salinity":
         score -= 15
         pest_links.append(
@@ -279,7 +274,6 @@ def generate_advisory(payload: Dict[str, Any]) -> Dict[str, Any]:
 
     soil_eval = _evaluate_soil(payload.get("soil", {}), crop)
 
-    # Prioritized Organic-First Recommendations
     base_organics = ORGANIC_TOOLKIT.get(issue_type, ORGANIC_TOOLKIT["borer"])
     organic_recommendations: List[Dict[str, Any]] = []
     for idx, item in enumerate(base_organics, start=1):
@@ -309,7 +303,6 @@ def generate_advisory(payload: Dict[str, Any]) -> Dict[str, Any]:
             "soil_compatibility_note": soil_note,
         })
 
-    # Targeted Pesticide Advisory & Safety Guardrails
     pesticide_ref = TARGETED_PESTICIDES.get(issue_type, TARGETED_PESTICIDES["borer"])
     phi_days = int(pesticide_ref["phi_days"])
 

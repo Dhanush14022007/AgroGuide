@@ -10,7 +10,7 @@ function escapeHtml(text) {
     .replaceAll('"', "&quot;");
 }
 
-export function renderMoreMenu(container, { bilingual, savedCount, farmProfile, onSelectItem }) {
+export function renderMoreMenu(container, { bilingual, savedCount, farmProfile, currentUser, onSelectItem }) {
   const groups = [
     {
       title: bilingual ? "ಬೆಳೆ ರಕ್ಷಣೆ ಮತ್ತು ಚಿಕಿತ್ಸೆ · Crop Protection & Treatments" : "Crop Protection & Treatments",
@@ -67,6 +67,31 @@ export function renderMoreMenu(container, { bilingual, savedCount, farmProfile, 
     {
       title: bilingual ? "ವೈಯಕ್ತಿಕ ಮತ್ತು ಸಹಾಯ · Personal & Help" : "Personal & Help",
       items: [
+        {
+          id: "dashboard",
+          icon: "📊",
+          title: currentUser ? `User Dashboard (${currentUser.full_name})` : "User Dashboard (Login Required)",
+          desc: currentUser
+            ? "View your account summary, verification status, and profile settings."
+            : "Sign in to access your protected farmer dashboard and account profile.",
+        },
+        ...(currentUser
+          ? [
+              {
+                id: "logout",
+                icon: "🚪",
+                title: "Logout",
+                desc: "Sign out securely and clear your active session.",
+              },
+            ]
+          : [
+              {
+                id: "login",
+                icon: "🔐",
+                title: "Login / Register",
+                desc: "Sign in with Email/Password, Mobile OTP, or Google.",
+              },
+            ]),
         {
           id: "saved",
           icon: "💾",

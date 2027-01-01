@@ -1,0 +1,27 @@
+[project]
+name = "agroguide-backend"
+version = "1.0.0"
+description = "AGROGUIDE – Smart Pesticide Advisory & Organic Farming Assistant API"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.36",
+    "psycopg[binary]>=3.2.3",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "email-validator>=2.2.0",
+    "pyjwt>=2.10.0",
+    "bcrypt>=4.2.0",
+    "python-multipart>=0.0.17",
+    "google-genai>=2.25.0",
+    "reportlab>=4.2.5",
+    "pypdf>=5.1.0",
+    "pillow>=11.0.0",
+    "httpx>=0.28.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]

@@ -90,6 +90,32 @@
             <span class="advisor-sub" id="header-profile-sub">Set District</span>
           </span>
         </button>
+
+        <!-- Auth Guest Actions (Login / Register) -->
+        <div id="auth-guest-actions" class="auth-nav-group">
+          <button id="btn-nav-login" type="button" class="btn-secondary auth-nav-btn">Login</button>
+          <button id="btn-nav-register" type="button" class="btn-auth-register">Register</button>
+        </div>
+
+        <!-- Authenticated User Menu -->
+        <div id="auth-user-menu" class="dropdown-wrap" hidden>
+          <button type="button" id="btn-user-menu" class="advisor-pill" aria-expanded="false" aria-haspopup="true">
+            <span class="advisor-avatar" id="nav-user-initials">AG</span>
+            <span class="advisor-meta">
+              <span class="advisor-title" id="nav-user-name">Farmer</span>
+              <span class="advisor-sub">Dashboard</span>
+            </span>
+          </button>
+          <div class="dropdown-menu" id="user-dropdown" hidden>
+            <div class="dropdown-header">
+              <strong id="dropdown-user-fullname">Farmer Account</strong>
+              <span id="dropdown-user-contact">Signed in</span>
+            </div>
+            <button type="button" class="dropdown-item" data-auth-nav="dashboard">📊 User Dashboard &amp; Profile</button>
+            <button type="button" class="dropdown-item" data-auth-nav="verify">✉️ Verify Email / SMS</button>
+            <button type="button" class="dropdown-item" id="btn-nav-logout" style="color:#991b1b;">🚪 Logout</button>
+          </div>
+        </div>
       </div>
     </div>
   </header>
@@ -168,6 +194,16 @@
           <div id="help-support-root"></div>
         </div>
       </div>
+    </section>
+
+    <!-- 6. AUTHENTICATION PANEL (Login, Register, OTP, Google, Forgot/Reset, Verify) -->
+    <section id="panel-auth" class="view-panel" aria-label="Authentication">
+      <div id="auth-views-root"></div>
+    </section>
+
+    <!-- 7. PROTECTED USER DASHBOARD & PROFILE MANAGEMENT PANEL -->
+    <section id="panel-dashboard" class="view-panel" aria-label="User Dashboard">
+      <div id="user-dashboard-root"></div>
     </section>
   </main>
 

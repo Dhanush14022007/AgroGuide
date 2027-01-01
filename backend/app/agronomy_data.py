@@ -445,7 +445,6 @@ CROPS: Dict[str, Dict[str, Any]] = {
     },
 }
 
-# Organic & biological intervention catalog indexed by issue type
 ORGANIC_TOOLKIT: Dict[str, List[Dict[str, Any]]] = {
     "borer": [
         {
@@ -616,7 +615,6 @@ ORGANIC_TOOLKIT: Dict[str, List[Dict[str, Any]]] = {
     ],
 }
 
-# Threshold-based targeted pesticide reference database (last-resort when ETL crossed)
 TARGETED_PESTICIDES: Dict[str, Dict[str, Any]] = {
     "borer": {
         "active_ingredient": "Chlorantraniliprole 18.5% SC (or Spinosad 45% SC for low-impact IPM)",
