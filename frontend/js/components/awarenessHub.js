@@ -72,7 +72,7 @@ export function renderAwarenessHub(container, { articles, activeCategory, search
         </div>
 
         <div class="hub-hero-photo">
-          <img src="/assets/organic-soil.jpg" alt="Farmer hands holding rich dark organic compost with healthy green crop seedlings" />
+          <img src="./assets/organic-soil.jpg" alt="Farmer hands holding rich dark organic compost with healthy green crop seedlings" />
         </div>
       </div>
 

@@ -84,7 +84,7 @@ export function renderHomeView(container, { bilingual, farmProfile, savedCount, 
       <!-- Friendly Hero Greeting Card -->
       <section class="home-hero-card" aria-label="Welcome">
         <div class="home-hero-bg">
-          <img src="/assets/hero-farmland.jpg" alt="Sunlit green farmland in Karnataka" />
+          <img src="./assets/hero-farmland.jpg" alt="Sunlit green farmland in Karnataka" />
           <div class="home-hero-scrim"></div>
         </div>
         <div class="home-hero-inner">
