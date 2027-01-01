@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: agroguide
+    runtime: python
+    buildCommand: pip install -e ./backend
+    startCommand: python backend/server.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
